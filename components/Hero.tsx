@@ -34,8 +34,8 @@ export default function Hero() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=90"
-          alt="Merry Plates restaurant interior — warm candlelit dining room"
+          src="/images/hero-bg.jpg"
+          alt="Merry Plates Restaurant outdoor terrace with sweeping mountain and valley views in Batangas"
           fill
           className="object-cover object-center"
           priority
@@ -73,7 +73,7 @@ export default function Hero() {
           >
             <span className="block w-8 h-px bg-[#B8963A]" />
             <span className="section-label text-[#B8963A]" style={{ color: '#B8963A' }}>
-              Fine Dining &amp; Sharing Plates
+              Mountain Dining &middot; Mataas na Kahoy, Batangas
             </span>
           </motion.div>
 
@@ -101,9 +101,10 @@ export default function Hero() {
             className="text-[#FAF5EC]/80 text-lg font-light leading-relaxed mb-10 max-w-md"
             style={{ fontFamily: 'var(--font-inter)' }}
           >
-            Celebrating the joy of communal dining through
-            seasonal flavours, artful cooking, and a warm,
-            convivial atmosphere.
+            Perched above the valleys of Batangas, we offer
+            exceptional Filipino and international cuisine —
+            enjoyed beside our infinity pool with panoramic
+            mountain views.
           </motion.p>
 
           {/* CTAs */}
@@ -166,7 +167,7 @@ export default function Hero() {
         </p>
         <p className="text-[#FAF5EC]/30 text-[0.6rem] tracking-[0.16em] uppercase"
           style={{ fontFamily: 'var(--font-inter)' }}>
-          Crafted with Passion
+          Mataas na Kahoy, Batangas
         </p>
       </motion.div>
     </section>

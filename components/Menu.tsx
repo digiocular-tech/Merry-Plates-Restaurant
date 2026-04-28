@@ -6,52 +6,52 @@ import { ArrowRight } from 'lucide-react'
 
 const dishes = [
   {
-    name: 'Heritage Tomato Tart',
-    category: 'Small Plate',
+    name: 'Black Ink Pasta',
+    category: 'Pasta',
     description:
-      'Seasonal heritage tomatoes, 24-month aged parmesan, fresh basil oil, aged balsamic reduction, sourdough crumb.',
-    price: '£14',
-    tag: 'Vegetarian',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700&q=85',
-    imageAlt: 'Heritage tomato tart with basil oil and parmesan',
-  },
-  {
-    name: 'Wild Sea Bass',
-    category: 'Sharing Plate',
-    description:
-      'Pan-seared line-caught sea bass, saffron butter sauce, seasonal samphire, coastal herbs, charred lemon.',
-    price: '£28',
+      'Squid ink pasta with calamari rings, garlic cream sauce, and grilled sourdough — plated with the mountains as your backdrop.',
+    price: '₱340',
     tag: 'Signature',
-    image: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=700&q=85',
-    imageAlt: 'Wild sea bass with saffron butter and samphire',
+    image: '/images/food-pasta.jpg',
+    imageAlt: 'Black ink pasta with calamari held over the Merry Plates infinity pool',
   },
   {
-    name: 'Grass-Fed Short Rib',
-    category: 'Large Plate',
+    name: 'Clubhouse Sandwich',
+    category: 'Starters',
     description:
-      '48-hour braised beef short rib, celeriac purée, black truffle gremolata, bone marrow jus, pickled shallot.',
-    price: '£36',
-    tag: 'Chef\'s Favourite',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=85',
-    imageAlt: 'Braised grass-fed short rib with celeriac and truffle',
+      'Triple-decker toasted sandwich stacked with ham, egg, tomato, and lettuce — served with golden seasoned fries.',
+    price: '₱335',
+    tag: 'Bestseller',
+    image: '/images/food-sandwich.jpg',
+    imageAlt: 'Clubhouse sandwich with fries held over the infinity pool at Merry Plates',
   },
   {
-    name: 'Dark Chocolate Délice',
-    category: 'Dessert',
+    name: 'Aloha Pizza',
+    category: 'Pizza',
     description:
-      'Valrhona 70% chocolate, salted caramel, toasted hazelnut praline, vanilla bean ice cream, gold leaf.',
-    price: '£11',
-    tag: 'House Favourite',
-    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&q=85',
-    imageAlt: 'Dark chocolate délice with salted caramel and praline',
+      'Hand-stretched dough topped with tomato sauce, mozzarella, sweet pineapple, and ham — baked to golden perfection.',
+    price: '₱339',
+    tag: "Crowd Favourite",
+    image: '/images/food-ramen-pizza.jpg',
+    imageAlt: 'Merry Plates Aloha pizza and ramen overhead flat lay',
+  },
+  {
+    name: 'TapSiLog',
+    category: 'Filipino Breakfast',
+    description:
+      'Classic Filipino tapsilog: marinated beef tapa, garlic fried rice, and sunny-side up egg — a Merry Plates morning staple.',
+    price: '₱179',
+    tag: 'Local Favourite',
+    image: '/images/food-silog.jpg',
+    imageAlt: 'TapSiLog Filipino breakfast spread on the Merry Plates terrace',
   },
 ]
 
 const tagColors: Record<string, string> = {
-  Vegetarian: 'bg-[#7A9E82]/15 text-[#567A5E]',
   Signature: 'bg-[#B8963A]/15 text-[#8A6C2A]',
-  "Chef's Favourite": 'bg-[#1B3A2D]/10 text-[#1B3A2D]',
-  'House Favourite': 'bg-[#1B3A2D]/10 text-[#1B3A2D]',
+  Bestseller: 'bg-[#7A9E82]/15 text-[#567A5E]',
+  "Crowd Favourite": 'bg-[#1B3A2D]/10 text-[#1B3A2D]',
+  'Local Favourite': 'bg-[#1B3A2D]/10 text-[#1B3A2D]',
 }
 
 export default function Menu() {
@@ -81,7 +81,7 @@ export default function Menu() {
         {/* Header */}
         <div className="text-center mb-16">
           <div className="reveal">
-            <span className="section-label">Signature Dishes</span>
+            <span className="section-label">From Our Kitchen</span>
             <span className="gold-line-center" />
           </div>
           <h2
@@ -94,8 +94,8 @@ export default function Menu() {
             className="text-[#4A4540] text-base max-w-lg mx-auto mt-5 leading-relaxed reveal reveal-delay-2"
             style={{ fontFamily: 'var(--font-inter)' }}
           >
-            Handpicked from our current seasonal menu — dishes that capture everything
-            we love about sharing plates and exceptional ingredients.
+            From classic Filipino silog breakfasts to artisan pizzas, ramen, and
+            signature pasta — every dish is made with heart and served with a view.
           </p>
         </div>
 
@@ -140,9 +140,7 @@ export default function Menu() {
                       {dish.name}
                     </h3>
                   </div>
-                  <span
-                    className="font-display text-[#B8963A] text-xl flex-shrink-0"
-                  >
+                  <span className="font-display text-[#B8963A] text-xl flex-shrink-0">
                     {dish.price}
                   </span>
                 </div>
@@ -166,7 +164,7 @@ export default function Menu() {
               className="text-[0.65rem] tracking-[0.18em] uppercase text-[#7A9E82]"
               style={{ fontFamily: 'var(--font-inter)' }}
             >
-              Spring / Summer Menu 2025
+              Filipino &amp; International Cuisine
             </span>
             <div className="h-px w-12 bg-[#E8DFD0]" />
           </div>

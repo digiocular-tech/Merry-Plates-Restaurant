@@ -64,15 +64,20 @@ export default function Footer() {
                 Plates
               </p>
             </div>
-            <p className="text-[#FAF5EC]/60 text-sm leading-relaxed mb-6"
+            <p className="text-[#FAF5EC]/60 text-sm leading-relaxed mb-2"
               style={{ fontFamily: 'var(--font-inter)' }}>
-              Fine dining &amp; sharing plates in the heart of London.
-              Seasonal menus, curated wines, warm hospitality.
+              Hilltop dining in Mataas na Kahoy, Batangas.
+              Filipino &amp; international cuisine, infinity pool views,
+              warm hospitality.
+            </p>
+            <p className="text-[#FAF5EC]/40 text-xs mb-6"
+              style={{ fontFamily: 'var(--font-inter)' }}>
+              0927-400-1008
             </p>
             <div className="flex gap-3">
               {[
-                { icon: InstagramIcon, label: 'Instagram', href: 'https://instagram.com' },
-                { icon: FacebookIcon, label: 'Facebook', href: 'https://facebook.com' },
+                { icon: InstagramIcon, label: 'Instagram', href: 'https://www.instagram.com/merryplates.restaurant/' },
+                { icon: FacebookIcon, label: 'Facebook', href: 'https://www.facebook.com/people/Merry-Plates-Restaurant/61585678775997/' },
               ].map(({ icon: Icon, label, href }) => (
                 <a
                   key={label}
@@ -123,18 +128,17 @@ export default function Footer() {
               </li>
               <li>
                 <span className="text-[#FAF5EC]/40 text-xs">Tue – Thu</span>
-                <br /><span>6:00pm – 10:00pm</span>
+                <br /><span>7:00am – 9:00pm</span>
               </li>
               <li>
-                <span className="text-[#FAF5EC]/40 text-xs">Fri – Sat</span>
-                <br /><span>12:00pm – 2:30pm</span>
-                <br /><span>6:00pm – 11:00pm</span>
-              </li>
-              <li>
-                <span className="text-[#FAF5EC]/40 text-xs">Sun</span>
-                <br /><span>12:00pm – 4:00pm</span>
+                <span className="text-[#FAF5EC]/40 text-xs">Fri – Sun</span>
+                <br /><span>7:00am – 10:00pm</span>
               </li>
             </ul>
+            <p className="text-[#FAF5EC]/30 text-xs mt-5 leading-relaxed"
+              style={{ fontFamily: 'var(--font-inter)' }}>
+              For bookings, message us on Facebook or call 0927-400-1008
+            </p>
           </div>
 
           {/* Newsletter */}
@@ -145,7 +149,7 @@ export default function Footer() {
             </p>
             <p className="text-[#FAF5EC]/60 text-sm leading-relaxed mb-5"
               style={{ fontFamily: 'var(--font-inter)' }}>
-              Seasonal menu launches, special events, and exclusive offers — direct to your inbox.
+              New menu launches, special events, and exclusive promos — direct to your inbox.
             </p>
 
             {!subscribed ? (
@@ -182,7 +186,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[#FAF5EC]/30 text-xs"
             style={{ fontFamily: 'var(--font-inter)' }}>
-            © {new Date().getFullYear()} Merry Plates Ltd. All rights reserved.
+            © {new Date().getFullYear()} Merry Plates Restaurant. All rights reserved.
           </p>
           <div className="flex gap-5">
             {policies.map((p) => (

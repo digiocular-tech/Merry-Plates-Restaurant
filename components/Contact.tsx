@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-import { MapPin, Phone, Mail } from 'lucide-react'
+import { MapPin, Phone } from 'lucide-react'
 
 function InstagramIcon({ size = 15 }: { size?: number }) {
   return (
@@ -74,12 +74,12 @@ export default function Contact() {
                   style={{ fontFamily: 'var(--font-inter)' }}>Address</p>
                 <address className="not-italic text-[#2E2924] text-sm leading-relaxed"
                   style={{ fontFamily: 'var(--font-inter)' }}>
-                  12 Blossom Lane<br />
-                  Marylebone<br />
-                  London, W1U 4AE
+                  Barangay Mangahan<br />
+                  Mataas na Kahoy<br />
+                  Batangas, Philippines
                 </address>
                 <a
-                  href="https://maps.google.com"
+                  href="https://www.google.com/maps/dir/?api=1&destination=13.9647167,121.0940251"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-[#1B3A2D] text-xs tracking-[0.12em] uppercase mt-3 hover:text-[#B8963A] transition-colors duration-300 font-medium"
@@ -102,36 +102,42 @@ export default function Contact() {
                 <p className="text-[0.62rem] font-medium tracking-[0.18em] uppercase text-[#B8963A] mb-2"
                   style={{ fontFamily: 'var(--font-inter)' }}>Telephone</p>
                 <a
-                  href="tel:+442071234567"
+                  href="tel:+639274001008"
                   className="text-[#2E2924] text-sm hover:text-[#B8963A] transition-colors duration-300"
                   style={{ fontFamily: 'var(--font-inter)' }}
                 >
-                  +44 (0)20 7123 4567
+                  0927-400-1008
                 </a>
                 <p className="text-[#9A9590] text-xs mt-1"
                   style={{ fontFamily: 'var(--font-inter)' }}>
-                  Tue–Sat: 11am – 10pm
+                  For reservations &amp; orders
                 </p>
               </div>
             </div>
 
             <div className="h-px bg-[#E8DFD0]" />
 
-            {/* Email */}
+            {/* Book via Facebook */}
             <div className="flex gap-4">
               <div className="w-10 h-10 flex-shrink-0 rounded-full border border-[#B8963A]/30 flex items-center justify-center text-[#B8963A]">
-                <Mail size={14} strokeWidth={1.5} />
+                <FacebookIcon size={14} />
               </div>
               <div>
                 <p className="text-[0.62rem] font-medium tracking-[0.18em] uppercase text-[#B8963A] mb-2"
-                  style={{ fontFamily: 'var(--font-inter)' }}>Email</p>
+                  style={{ fontFamily: 'var(--font-inter)' }}>Book via Facebook</p>
                 <a
-                  href="mailto:hello@merryplates.co.uk"
+                  href="https://www.facebook.com/people/Merry-Plates-Restaurant/61585678775997/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-[#2E2924] text-sm hover:text-[#B8963A] transition-colors duration-300"
                   style={{ fontFamily: 'var(--font-inter)' }}
                 >
-                  hello@merryplates.co.uk
+                  Merry Plates Restaurant
                 </a>
+                <p className="text-[#9A9590] text-xs mt-1"
+                  style={{ fontFamily: 'var(--font-inter)' }}>
+                  Message us to reserve your table
+                </p>
               </div>
             </div>
 
@@ -143,8 +149,8 @@ export default function Contact() {
                 style={{ fontFamily: 'var(--font-inter)' }}>Follow Us</p>
               <div className="flex gap-3">
                 {[
-                  { icon: InstagramIcon, label: 'Instagram', href: 'https://instagram.com' },
-                  { icon: FacebookIcon, label: 'Facebook', href: 'https://facebook.com' },
+                  { icon: InstagramIcon, label: 'Instagram', href: 'https://www.instagram.com/merryplates.restaurant/' },
+                  { icon: FacebookIcon, label: 'Facebook', href: 'https://www.facebook.com/people/Merry-Plates-Restaurant/61585678775997/' },
                 ].map(({ icon: Icon, label, href }) => (
                   <a
                     key={label}
@@ -165,8 +171,8 @@ export default function Contact() {
           <div className="lg:col-span-3 reveal reveal-delay-2">
             <div className="w-full h-80 lg:h-full min-h-[360px] rounded-card overflow-hidden shadow-card border border-[#E8DFD0]">
               <iframe
-                title="Merry Plates location map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.713538696716!2d-0.15611648422942835!3d51.51998917963649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876052b37a553fb%3A0xc499b14f7efa35fb!2sMarylebone%2C%20London!5e0!3m2!1sen!2suk!4v1700000000000!5m2!1sen!2suk"
+                title="Merry Plates Restaurant location — Mataas na Kahoy, Batangas"
+                src="https://maps.google.com/maps?q=13.9647167,121.0940251&z=16&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: 'contrast(1.05) saturate(0.85)' }}

@@ -5,46 +5,40 @@ import Image from 'next/image'
 
 const images = [
   {
-    src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85',
-    alt: 'Warm candlelit dining room at Merry Plates',
-    caption: 'The Dining Room',
+    src: '/images/food-pasta.jpg',
+    alt: 'Black Ink Pasta with calamari and grilled toast, held over the infinity pool at Merry Plates',
+    caption: 'Black Ink Pasta',
     span: 'col-span-2 row-span-2',
-    aspect: 'aspect-square',
   },
   {
-    src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=85',
-    alt: 'Beautifully plated seasonal dish',
-    caption: 'The Kitchen',
+    src: '/images/interior-wall.jpg',
+    alt: 'Merry Plates Restaurant interior — elegant striped wall with silver scripted logo',
+    caption: 'The Interior',
     span: 'col-span-1 row-span-1',
-    aspect: 'aspect-[4/3]',
   },
   {
-    src: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700&q=85',
-    alt: 'Chef preparing dishes in the kitchen',
-    caption: 'Behind the Pass',
+    src: '/images/staff-coffee.jpg',
+    alt: 'Smiling Merry Plates staff member in branded apron serving iced coffee',
+    caption: 'Our Team',
     span: 'col-span-1 row-span-1',
-    aspect: 'aspect-[4/3]',
   },
   {
-    src: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?w=700&q=85',
-    alt: 'Curated wine and cocktail selection',
-    caption: 'Wine & Cocktails',
+    src: '/images/terrace-dining.jpg',
+    alt: 'Couple dining on the outdoor terrace with panoramic mountain and valley views',
+    caption: 'Mountain Views',
     span: 'col-span-1 row-span-2',
-    aspect: 'aspect-[3/4]',
   },
   {
-    src: 'https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=700&q=85',
-    alt: 'A stunning sharing plate to start the evening',
-    caption: 'Sharing Plates',
+    src: '/images/food-sandwich.jpg',
+    alt: 'Club sandwich with golden fries, held over the infinity pool',
+    caption: 'Club Sandwich',
     span: 'col-span-1 row-span-1',
-    aspect: 'aspect-[4/3]',
   },
   {
-    src: 'https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=700&q=85',
-    alt: 'Guests enjoying the atmosphere',
-    caption: 'The Experience',
+    src: '/images/food-ramen-pizza.jpg',
+    alt: 'Cheesy pork ramen bowl alongside two Merry Plates pizzas — a birds-eye spread',
+    caption: 'Ramen & Pizza',
     span: 'col-span-1 row-span-1',
-    aspect: 'aspect-[4/3]',
   },
 ]
 
@@ -88,8 +82,8 @@ export default function Gallery() {
             className="text-[#4A4540] text-sm max-w-xs leading-relaxed reveal reveal-delay-2"
             style={{ fontFamily: 'var(--font-inter)' }}
           >
-            A glimpse into our kitchen, our dining room, and the dishes
-            that define each season at Merry Plates.
+            A glimpse into our kitchen, our view, and the dishes
+            we love serving at Merry Plates, Batangas.
           </p>
         </div>
 
@@ -161,13 +155,13 @@ export default function Gallery() {
             Follow our journey on Instagram
           </p>
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/merryplates.restaurant/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-[#1B3A2D] text-sm font-medium tracking-[0.12em] uppercase hover:text-[#B8963A] transition-colors duration-300 inline-flex items-center gap-2"
             style={{ fontFamily: 'var(--font-inter)' }}
           >
-            @merryplates
+            @merryplates.restaurant
             <span className="w-6 h-px bg-current" />
           </a>
         </div>

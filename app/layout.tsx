@@ -2,15 +2,15 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Merry Plates | Fine Dining & Sharing Plates',
+  title: 'Merry Plates Restaurant | Mataas na Kahoy, Batangas',
   description:
-    'Experience exceptional seasonal cuisine and the joy of communal dining at Merry Plates. Artfully crafted sharing plates, curated wines, and a warm, celebratory atmosphere.',
-  keywords: ['restaurant', 'fine dining', 'sharing plates', 'seasonal menu', 'Merry Plates'],
+    'Hilltop dining in Mataas na Kahoy, Batangas. Enjoy Filipino and international cuisine — pizzas, ramen, pasta, and Silog meals — beside our stunning infinity pool with panoramic mountain views.',
+  keywords: ['restaurant', 'Batangas restaurant', 'Mataas na Kahoy', 'hilltop dining', 'infinity pool', 'Filipino food', 'Merry Plates', 'Batangas'],
   openGraph: {
-    title: 'Merry Plates | Fine Dining & Sharing Plates',
-    description: 'Exceptional seasonal cuisine and the joy of communal dining.',
+    title: 'Merry Plates Restaurant | Mataas na Kahoy, Batangas',
+    description: 'Hilltop Filipino and international dining with infinity pool views in Batangas.',
     type: 'website',
-    locale: 'en_GB',
+    locale: 'en_PH',
   },
   robots: {
     index: true,
